@@ -26,6 +26,16 @@
 
 ## Proyectos destacados
 
+### ⭐ Lo más reciente: MedSur · Tablero de Ventas Regionales
+
+<a href="https://github.com/hpdiaz2000-ux/medsur-ventas-regionales"><img src="https://raw.githubusercontent.com/hpdiaz2000-ux/medsur-ventas-regionales/main/assets/medsur_demo.gif" alt="Recorrido del tablero MedSur" width="100%"></a>
+
+Tablero Power BI de una distribuidora de insumos médicos en Chile, Perú y Argentina (datos ficticios). Sigue cada dólar **de la cotización a la factura** y responde tres preguntas: ¿vamos a cumplir la meta?, ¿dónde se traba la plata? y ¿cuánto termina siendo utilidad?
+
+📊 [Ver el tablero publicado](https://app.powerbi.com/view?r=eyJrIjoiYWMxN2EyY2EtYmM2Zi00ZTFjLWEwNGItMDViZWE4M2E3MzYxIiwidCI6ImNjMDA0MzM4LTYyNDItNGIxNy1iNzdkLTc2ZWRlY2Q2ZmVkYyJ9) · 🧭 [Mapa de linaje interactivo](https://hpdiaz2000-ux.github.io/medsur-ventas-regionales/) · 💻 [Repositorio y paso a paso](https://github.com/hpdiaz2000-ux/medsur-ventas-regionales)
+
+### Otros proyectos
+
 | Proyecto | Qué hace | Tecnologías |
 |---|---|---|
 | [**Automatización de búsqueda laboral**](https://github.com/hpdiaz2000-ux/n8n-postulaciones-powerbi) | Lee los correos de postulación y rechazo, los registra sin duplicados y los muestra en un tablero para decidir dónde enfocar la búsqueda. | n8n · JavaScript · Google Sheets · Power BI |
@@ -66,6 +76,7 @@
 
 ## En qué estoy ahora
 
+- 🔮 **MedSur Pronóstico**: pronóstico automático de ventas que elige el mejor modelo, lo muestra en Power BI y avisa si no se llegará a la meta.
 - 🔨 Un proyecto de **ciencia de datos aplicado a minería**: predicción de calidad en una planta de flotación.
 - 📚 Preparando la certificación **PSM I (Scrum)**.
 - 💼 Disponible para roles de **IT Business Partner, BI y Datos, Gestión de servicios TI y Proyectos TI**.
