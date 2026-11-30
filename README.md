@@ -69,7 +69,6 @@ Tablero Power BI de una distribuidora de insumos médicos en Chile, Perú y Arge
 
 **Gestión**<br>
 <img src="https://img.shields.io/badge/ITIL-Gestión%20de%20servicios-5C2D91?style=flat-square">
-<img src="https://img.shields.io/badge/Scrum%20%2F%20Kanban-Proyectos-0052CC?style=flat-square">
 <img src="https://img.shields.io/badge/SLA-Proveedores-1F3A68?style=flat-square">
 
 ---
@@ -78,7 +77,7 @@ Tablero Power BI de una distribuidora de insumos médicos en Chile, Perú y Arge
 
 - 🔮 **MedSur Pronóstico**: pronóstico automático de ventas que elige el mejor modelo, lo muestra en Power BI y avisa si no se llegará a la meta.
 - 🔨 Un proyecto de **ciencia de datos aplicado a minería**: predicción de calidad en una planta de flotación.
-- 📚 Preparando la certificación **PSM I (Scrum)**.
+- 📚 Estudiando **Scrum y Kanban**: los vi aplicados en proyectos donde participé y ahora estoy formalizando los conceptos.
 - 💼 Disponible para roles de **IT Business Partner, BI y Datos, Gestión de servicios TI y Proyectos TI**.
 
 <p align="center"><i>¿Conversamos? Escríbeme por <a href="https://www.linkedin.com/in/hector-diaz-salgado-84aa0631">LinkedIn</a>.</i></p>
